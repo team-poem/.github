@@ -1,7 +1,7 @@
 # Hello, we are POEM ✍️
 
-**P**rojects **O**ften **E**nd **M**iserably.  
-The name means “projects often end miserably.”
+POEM.  
+The name means “**P**rojects **O**ften **E**nd **M**iserably.”
 
 It’s true. Projects often fail.  
 Some projects never reach the end.  
